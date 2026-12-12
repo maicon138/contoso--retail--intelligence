@@ -43,25 +43,25 @@ O projeto foi desenvolvido seguindo um fluxo de preparação, organização e an
 
 Análise dos principais indicadores comerciais, incluindo faturamento, lucro bruto, margem de lucro, registros de venda, quantidade vendida, desempenho mensal, canais de venda, categorias e regiões geográficas.
 
-![Visão Executiva](./visao%20-%20executiva.png)
+![Visão Executiva](imagens/visao-executiva.png)
 
 ### 2. Análise de Produtos
 
 Análise de rentabilidade por categoria, subcategoria e produto, permitindo identificar os produtos e categorias com maiores margens de lucro.
 
-![Análise de Produtos](./análise-produtos.png)
+![Análise de Produtos](imagens/analise-produtos.png)
 
 ### 3. Análise de Clientes
 
 Avaliação do perfil demográfico e da distribuição dos clientes por faixa de renda, faixa etária, gênero, continente e país.
 
-![Análise de Clientes](./analise-clientes.png)
+![Análise de Clientes](imagens/analise-clientes.png)
 
 ### 4. Operações e Canais
 
 Análise do desempenho dos canais de venda, faturamento por marca, valores devolvidos, descontos e eficiência comercial por loja.
 
-![Operações e Canais](./operacoes-e-canais)
+![Operações e Canais](imagens/operacoes-e-canais.png)
 
 ## Principais Indicadores
 

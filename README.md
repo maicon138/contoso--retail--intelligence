@@ -1,46 +1,59 @@
 # Contoso Retail Intelligence
 
-Projeto de Business Intelligence desenvolvido para analisar o desempenho comercial, o comportamento dos clientes, a rentabilidade dos produtos e a eficiência dos canais de venda.
+Projeto de Business Intelligence desenvolvido para analisar o desempenho comercial, a rentabilidade dos produtos, o perfil dos clientes e a eficiência operacional de uma operação de varejo.
 
-A solução integra **Python, Pandas, SQL Server e Power BI**, contemplando tratamento de dados, consultas SQL, modelagem e desenvolvimento de dashboards interativos.
+A solução integra **Python, Pandas, SQL Server e Power BI**, utilizando processos de preparação e tratamento de dados, consultas SQL, modelagem de dados e indicadores analíticos para transformar dados em informações relevantes para a tomada de decisão.
 
 ## Objetivo do Projeto
 
-Transformar dados comerciais em informações estratégicas para apoiar a tomada de decisão, permitindo identificar tendências, oportunidades e resultados do negócio.
+Desenvolver uma solução de Business Intelligence capaz de oferecer uma visão integrada do negócio, permitindo analisar resultados comerciais, identificar oportunidades de melhoria e acompanhar indicadores estratégicos.
 
 ## Tecnologias Utilizadas
 
-- **Python:** tratamento e preparação dos dados.
-- **Pandas:** manipulação e transformação de dados.
-- **SQL Server:** armazenamento, consultas e organização dos dados.
-- **Power BI:** modelagem, indicadores e visualizações interativas.
-- **DAX:** criação de medidas e indicadores analíticos.
+| Tecnologia | Aplicação no projeto |
+|---|---|
+| Python | Preparação e tratamento dos dados |
+| Pandas | Manipulação e transformação de dados |
+| SQL Server | Armazenamento e consultas SQL |
+| Power BI | Modelagem e visualização dos dados |
+| DAX | Criação de medidas e indicadores analíticos |
+
+## Arquitetura e Fluxo dos Dados
+
+O projeto foi desenvolvido seguindo um fluxo de preparação, organização e análise dos dados:
+
+1. **Preparação dos dados:** utilização de Python e Pandas para tratamento e organização das informações.
+2. **Armazenamento e consultas:** utilização do SQL Server para estruturar os dados e desenvolver consultas analíticas.
+3. **Modelagem:** organização das tabelas e relacionamentos para análise no Power BI.
+4. **Desenvolvimento analítico:** criação de medidas e indicadores utilizando DAX.
+5. **Visualização:** construção de dashboards interativos para exploração dos resultados.
 
 ## Etapas do Projeto
 
-1. Preparação e tratamento dos dados com Python e Pandas.
-2. Organização e consultas dos dados no SQL Server.
-3. Modelagem de dados para análise no Power BI.
-4. Desenvolvimento de medidas e indicadores com DAX.
-5. Criação de dashboards interativos e análise dos resultados.
+- Tratamento e preparação dos dados com Python e Pandas.
+- Organização dos dados e desenvolvimento de consultas SQL.
+- Modelagem de dados no Power BI.
+- Criação de medidas e indicadores com DAX.
+- Desenvolvimento de dashboards interativos.
+- Análise dos resultados comerciais e operacionais.
 
 ## Dashboards Desenvolvidos
 
 ### 1. Visão Executiva
 
-Análise dos principais indicadores comerciais, incluindo faturamento, lucro bruto, margem de lucro, vendas por canal, categorias e desempenho regional.
+Análise dos principais indicadores comerciais, incluindo faturamento, lucro bruto, margem de lucro, registros de venda, quantidade vendida, desempenho mensal, canais de venda, categorias e regiões geográficas.
 
-![Visão Executiva](./visao-executiva.png)
+![Visão Executiva](./visao%20-%20executiva.png)
 
 ### 2. Análise de Produtos
 
-Análise de rentabilidade por categoria, subcategoria e produto, permitindo identificar os produtos e categorias com melhor margem de lucro.
+Análise de rentabilidade por categoria, subcategoria e produto, permitindo identificar os produtos e categorias com maiores margens de lucro.
 
-![Análise de Produtos](./analise-produtos.png)
+![Análise de Produtos](./análise-produtos.png)
 
 ### 3. Análise de Clientes
 
-Avaliação do perfil demográfico e da distribuição dos clientes por faixa de renda, idade, gênero, continente e país.
+Avaliação do perfil demográfico e da distribuição dos clientes por faixa de renda, faixa etária, gênero, continente e país.
 
 ![Análise de Clientes](./analise-clientes.png)
 
@@ -48,25 +61,45 @@ Avaliação do perfil demográfico e da distribuição dos clientes por faixa de
 
 Análise do desempenho dos canais de venda, faturamento por marca, valores devolvidos, descontos e eficiência comercial por loja.
 
-![Operações e Canais](./operacoes-e-canais.png)
+![Operações e Canais](./operacoes-e-canais)
 
 ## Principais Indicadores
 
-- Faturamento
-- Lucro bruto
-- Margem de lucro
-- Quantidade vendida
-- Registros de venda
-- Valor de devoluções
-- Valor de descontos
-- Rentabilidade por produto e categoria
-- Distribuição e perfil de clientes
-- Desempenho por canal e loja
+- Faturamento.
+- Lucro bruto.
+- Margem de lucro.
+- Faturamento em relação ao ano anterior (YoY).
+- Registros de venda.
+- Quantidade vendida.
+- Valor de devoluções.
+- Valor de descontos.
+- Rentabilidade por produto e categoria.
+- Distribuição e perfil demográfico dos clientes.
+- Desempenho por canal de venda.
+- Eficiência comercial por loja.
 
-## Resultados
+## Modelagem e Análise de Dados
 
-O projeto reúne diferentes perspectivas do negócio em quatro dashboards, proporcionando uma visão integrada do desempenho comercial e operacional.
+A solução utiliza tabelas de vendas e dimensões para organizar as informações e permitir análises sob diferentes perspectivas do negócio.
+
+Foram desenvolvidas medidas DAX para calcular indicadores financeiros e comerciais, além de análises com filtros interativos e recursos de detalhamento (*drill-down*).
+
+## Resultados e Aprendizados
+
+O desenvolvimento do projeto proporcionou a aplicação prática de conceitos de análise de dados e Business Intelligence, integrando diferentes ferramentas em um fluxo de trabalho.
+
+Entre os principais conhecimentos aplicados estão:
+
+- Manipulação e tratamento de dados com Python e Pandas.
+- Consultas e organização de dados com SQL Server.
+- Modelagem de dados e relacionamentos.
+- Desenvolvimento de indicadores com DAX.
+- Construção de dashboards e visualizações interativas.
+- Análise de desempenho comercial e apoio à tomada de decisão.
 
 
 
+## Conclusão
+
+O Contoso Retail Intelligence demonstra a aplicação integrada de ferramentas de análise de dados e Business Intelligence, desde a preparação das informações até a construção de dashboards para acompanhamento de indicadores e análise estratégica do negócio.
 

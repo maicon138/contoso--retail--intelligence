@@ -67,6 +67,6 @@ Análise do desempenho dos canais de venda, faturamento por marca, valores devol
 
 O projeto reúne diferentes perspectivas do negócio em quatro dashboards, proporcionando uma visão integrada do desempenho comercial e operacional.
 
----
 
-**Projeto desenvolvido para portfólio profissional na área de Dados e Business Intelligence.**
+
+

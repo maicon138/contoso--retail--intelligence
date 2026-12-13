@@ -1,0 +1,181 @@
+﻿View,Indicador,Coluna,Quantidade
+vw_dim_calendario,Total de registros,,2556
+vw_dim_calendario,Lotes processados,,1
+vw_dim_calendario,Duplicados identificados dentro dos lotes,,0
+vw_dim_calendario,Valores nulos,CalendarDayOfWeek,0
+vw_dim_calendario,Valores nulos,CalendarDayOfWeekLabel,0
+vw_dim_calendario,Valores nulos,CalendarHalfYear,0
+vw_dim_calendario,Valores nulos,CalendarHalfYearLabel,0
+vw_dim_calendario,Valores nulos,CalendarMonth,0
+vw_dim_calendario,Valores nulos,CalendarMonthLabel,0
+vw_dim_calendario,Valores nulos,CalendarQuarter,0
+vw_dim_calendario,Valores nulos,CalendarQuarterLabel,0
+vw_dim_calendario,Valores nulos,CalendarWeek,0
+vw_dim_calendario,Valores nulos,CalendarWeekLabel,0
+vw_dim_calendario,Valores nulos,CalendarYear,0
+vw_dim_calendario,Valores nulos,CalendarYearLabel,0
+vw_dim_calendario,Valores nulos,DateDescription,0
+vw_dim_calendario,Valores nulos,Datekey,0
+vw_dim_calendario,Valores nulos,FiscalYear,0
+vw_dim_calendario,Valores nulos,FullDateLabel,0
+vw_dim_canais,Total de registros,,4
+vw_dim_canais,Lotes processados,,1
+vw_dim_canais,Duplicados identificados dentro dos lotes,,0
+vw_dim_canais,Valores nulos,ChannelDescription,0
+vw_dim_canais,Valores nulos,ChannelKey,0
+vw_dim_canais,Valores nulos,ChannelLabel,0
+vw_dim_canais,Valores nulos,ChannelName,0
+vw_dim_categorias,Total de registros,,8
+vw_dim_categorias,Lotes processados,,1
+vw_dim_categorias,Duplicados identificados dentro dos lotes,,0
+vw_dim_categorias,Valores nulos,ProductCategoryDescription,0
+vw_dim_categorias,Valores nulos,ProductCategoryKey,0
+vw_dim_categorias,Valores nulos,ProductCategoryLabel,0
+vw_dim_categorias,Valores nulos,ProductCategoryName,0
+vw_dim_clientes,Total de registros,,18869
+vw_dim_clientes,Lotes processados,,1
+vw_dim_clientes,Duplicados identificados dentro dos lotes,,0
+vw_dim_clientes,Valores nulos,BirthDate,385
+vw_dim_clientes,Valores nulos,CustomerKey,0
+vw_dim_clientes,Valores nulos,CustomerLabel,0
+vw_dim_clientes,Valores nulos,FirstName,385
+vw_dim_clientes,Valores nulos,Gender,385
+vw_dim_clientes,Valores nulos,GeographyKey,0
+vw_dim_clientes,Valores nulos,LastName,385
+vw_dim_clientes,Valores nulos,MaritalStatus,385
+vw_dim_clientes,Valores nulos,NumberChildrenAtHome,385
+vw_dim_clientes,Valores nulos,TotalChildren,385
+vw_dim_clientes,Valores nulos,YearlyIncome,0
+vw_dim_geografia,Total de registros,,674
+vw_dim_geografia,Lotes processados,,1
+vw_dim_geografia,Duplicados identificados dentro dos lotes,,0
+vw_dim_geografia,Valores nulos,CityName,157
+vw_dim_geografia,Valores nulos,ContinentName,0
+vw_dim_geografia,Valores nulos,GeographyKey,0
+vw_dim_geografia,Valores nulos,GeographyType,0
+vw_dim_geografia,Valores nulos,RegionCountryName,3
+vw_dim_geografia,Valores nulos,StateProvinceName,37
+vw_dim_lojas,Total de registros,,306
+vw_dim_lojas,Lotes processados,,1
+vw_dim_lojas,Duplicados identificados dentro dos lotes,,0
+vw_dim_lojas,Valores nulos,AddressLine1,7
+vw_dim_lojas,Valores nulos,AddressLine2,7
+vw_dim_lojas,Valores nulos,CloseDate,294
+vw_dim_lojas,Valores nulos,GeographyKey,0
+vw_dim_lojas,Valores nulos,OpenDate,0
+vw_dim_lojas,Valores nulos,Status,0
+vw_dim_lojas,Valores nulos,StoreDescription,0
+vw_dim_lojas,Valores nulos,StoreKey,0
+vw_dim_lojas,Valores nulos,StoreManager,0
+vw_dim_lojas,Valores nulos,StoreName,0
+vw_dim_lojas,Valores nulos,StoreType,0
+vw_dim_lojas,Valores nulos,ZipCode,41
+vw_dim_lojas,Valores nulos,ZipCodeExtension,41
+vw_dim_produtos,Total de registros,,2517
+vw_dim_produtos,Lotes processados,,1
+vw_dim_produtos,Duplicados identificados dentro dos lotes,,0
+vw_dim_produtos,Valores nulos,BrandName,0
+vw_dim_produtos,Valores nulos,ClassName,0
+vw_dim_produtos,Valores nulos,ColorName,0
+vw_dim_produtos,Valores nulos,Manufacturer,0
+vw_dim_produtos,Valores nulos,ProductDescription,1
+vw_dim_produtos,Valores nulos,ProductKey,0
+vw_dim_produtos,Valores nulos,ProductLabel,0
+vw_dim_produtos,Valores nulos,ProductName,0
+vw_dim_produtos,Valores nulos,ProductSubcategoryKey,0
+vw_dim_produtos,Valores nulos,Size,570
+vw_dim_promocoes,Total de registros,,28
+vw_dim_promocoes,Lotes processados,,1
+vw_dim_promocoes,Duplicados identificados dentro dos lotes,,0
+vw_dim_promocoes,Valores nulos,DiscountPercent,0
+vw_dim_promocoes,Valores nulos,EndDate,0
+vw_dim_promocoes,Valores nulos,MaxQuantity,28
+vw_dim_promocoes,Valores nulos,MinQuantity,28
+vw_dim_promocoes,Valores nulos,PromotionCategory,0
+vw_dim_promocoes,Valores nulos,PromotionDescription,0
+vw_dim_promocoes,Valores nulos,PromotionKey,0
+vw_dim_promocoes,Valores nulos,PromotionLabel,0
+vw_dim_promocoes,Valores nulos,PromotionName,0
+vw_dim_promocoes,Valores nulos,PromotionType,0
+vw_dim_promocoes,Valores nulos,StartDate,0
+vw_dim_subcategorias,Total de registros,,44
+vw_dim_subcategorias,Lotes processados,,1
+vw_dim_subcategorias,Duplicados identificados dentro dos lotes,,0
+vw_dim_subcategorias,Valores nulos,ProductCategoryKey,0
+vw_dim_subcategorias,Valores nulos,ProductSubcategoryDescription,0
+vw_dim_subcategorias,Valores nulos,ProductSubcategoryKey,0
+vw_dim_subcategorias,Valores nulos,ProductSubcategoryLabel,0
+vw_dim_subcategorias,Valores nulos,ProductSubcategoryName,0
+vw_dim_territorios,Total de registros,,265
+vw_dim_territorios,Lotes processados,,1
+vw_dim_territorios,Duplicados identificados dentro dos lotes,,0
+vw_dim_territorios,Valores nulos,EndDate,265
+vw_dim_territorios,Valores nulos,GeographyKey,0
+vw_dim_territorios,Valores nulos,SalesTerritoryCountry,0
+vw_dim_territorios,Valores nulos,SalesTerritoryGroup,0
+vw_dim_territorios,Valores nulos,SalesTerritoryKey,0
+vw_dim_territorios,Valores nulos,SalesTerritoryLabel,0
+vw_dim_territorios,Valores nulos,SalesTerritoryLevel,0
+vw_dim_territorios,Valores nulos,SalesTerritoryManager,0
+vw_dim_territorios,Valores nulos,SalesTerritoryName,0
+vw_dim_territorios,Valores nulos,SalesTerritoryRegion,0
+vw_dim_territorios,Valores nulos,StartDate,0
+vw_dim_territorios,Valores nulos,Status,0
+vw_estoque,Total de registros,,8013099
+vw_estoque,Lotes processados,,161
+vw_estoque,Duplicados identificados dentro dos lotes,,0
+vw_estoque,Valores nulos,Aging,0
+vw_estoque,Valores nulos,CurrencyKey,0
+vw_estoque,Valores nulos,DateKey,0
+vw_estoque,Valores nulos,DaysInStock,0
+vw_estoque,Valores nulos,InventoryKey,0
+vw_estoque,Valores nulos,MaxDayInStock,0
+vw_estoque,Valores nulos,MinDayInStock,0
+vw_estoque,Valores nulos,OnHandQuantity,0
+vw_estoque,Valores nulos,OnOrderQuantity,0
+vw_estoque,Valores nulos,ProductKey,0
+vw_estoque,Valores nulos,SafetyStockQuantity,0
+vw_estoque,Valores nulos,StoreKey,0
+vw_estoque,Valores nulos,UnitCost,0
+vw_vendas_loja,Total de registros,,3406089
+vw_vendas_loja,Lotes processados,,69
+vw_vendas_loja,Duplicados identificados dentro dos lotes,,0
+vw_vendas_loja,Valores nulos,ChannelKey,0
+vw_vendas_loja,Valores nulos,CurrencyKey,0
+vw_vendas_loja,Valores nulos,DateKey,0
+vw_vendas_loja,Valores nulos,DiscountAmount,0
+vw_vendas_loja,Valores nulos,DiscountQuantity,0
+vw_vendas_loja,Valores nulos,ProductKey,0
+vw_vendas_loja,Valores nulos,PromotionKey,0
+vw_vendas_loja,Valores nulos,ReturnAmount,0
+vw_vendas_loja,Valores nulos,ReturnQuantity,0
+vw_vendas_loja,Valores nulos,SalesAmount,0
+vw_vendas_loja,Valores nulos,SalesKey,0
+vw_vendas_loja,Valores nulos,SalesQuantity,0
+vw_vendas_loja,Valores nulos,StoreKey,0
+vw_vendas_loja,Valores nulos,TotalCost,0
+vw_vendas_loja,Valores nulos,UnitCost,0
+vw_vendas_loja,Valores nulos,UnitPrice,0
+vw_vendas_loja,Valores negativos,DiscountAmount,0
+vw_vendas_loja,Valores negativos,SalesAmount,0
+vw_vendas_loja,Valores negativos,TotalCost,0
+vw_vendas_online,Total de registros,,12627608
+vw_vendas_online,Lotes processados,,253
+vw_vendas_online,Duplicados identificados dentro dos lotes,,0
+vw_vendas_online,Valores nulos,CurrencyKey,0
+vw_vendas_online,Valores nulos,CustomerKey,0
+vw_vendas_online,Valores nulos,DateKey,0
+vw_vendas_online,Valores nulos,DiscountAmount,0
+vw_vendas_online,Valores nulos,ProductKey,0
+vw_vendas_online,Valores nulos,PromotionKey,0
+vw_vendas_online,Valores nulos,ReturnAmount,0
+vw_vendas_online,Valores nulos,ReturnQuantity,0
+vw_vendas_online,Valores nulos,SalesAmount,0
+vw_vendas_online,Valores nulos,SalesOrderLineNumber,0
+vw_vendas_online,Valores nulos,SalesOrderNumber,0
+vw_vendas_online,Valores nulos,SalesQuantity,0
+vw_vendas_online,Valores nulos,StoreKey,0
+vw_vendas_online,Valores nulos,TotalCost,0
+vw_vendas_online,Valores negativos,DiscountAmount,0
+vw_vendas_online,Valores negativos,SalesAmount,0
+vw_vendas_online,Valores negativos,TotalCost,0

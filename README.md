@@ -1,133 +1,39 @@
-# Contoso Retail Intelligence
+# Scripts SQL — Contoso Retail Intelligence
 
-Projeto de **Business Intelligence e Análise de Dados** desenvolvido para analisar o desempenho comercial, a rentabilidade dos produtos, o perfil dos clientes e a eficiência operacional de uma operação de varejo.
+Esta pasta reúne os scripts SQL desenvolvidos durante o projeto Contoso Retail Intelligence, organizados em duas categorias: criação de views e consultas analíticas.
 
-A solução integra **Python, Pandas, SQL Server e Power BI**, combinando preparação de dados, consultas SQL, processos de ETL, auditoria de qualidade, modelagem de dados e indicadores analíticos para transformar dados em informações relevantes para a tomada de decisão.
+## 1. Criação de Views
 
-## Objetivo do Projeto
+Pasta: `01_criacao_views/`
 
-Desenvolver uma solução de Business Intelligence capaz de oferecer uma visão integrada do negócio, permitindo acompanhar indicadores estratégicos, analisar resultados comerciais e identificar oportunidades de melhoria.
+Contém os scripts responsáveis pela criação e disponibilização de views no SQL Server, organizando os dados para utilização nas análises e no Power BI.
 
-## Tecnologias Utilizadas
+Principais atividades:
 
-| Tecnologia | Aplicação no projeto |
-|---|---|
-| Python | Automação e execução do pipeline de dados |
-| Pandas | Transformação, validação e análise dos dados |
-| SQL Server | Armazenamento, consultas e agregações |
-| SQL | Consultas analíticas e exploração dos dados |
-| Power BI | Modelagem e visualização dos dados |
-| DAX | Criação de medidas e indicadores analíticos |
+- Criação de views dimensionais.
+- Organização de informações de clientes, produtos, lojas e geografia.
+- Disponibilização de dados de vendas e estoque.
+- Estruturação das fontes utilizadas na modelagem do Power BI.
 
-## Arquitetura e Fluxo dos Dados
+## 2. Consultas Analíticas
 
-O projeto utiliza um fluxo integrado de preparação, processamento e análise dos dados:
+Pasta: `02_consultas_analiticas/`
 
-1. **Extração:** consulta às views disponibilizadas no SQL Server.
-2. **Processamento:** utilização de consultas SQL para realizar agregações diretamente no banco de dados.
-3. **Transformação:** utilização de Pandas para cálculos, organização e validação dos resultados.
-4. **Auditoria:** execução de verificações de qualidade, incluindo valores nulos, duplicidades dentro dos lotes e valores financeiros negativos.
-5. **Modelagem:** organização das tabelas e relacionamentos para análise no Power BI.
-6. **Visualização:** desenvolvimento de dashboards interativos e indicadores utilizando DAX.
+Contém consultas SQL desenvolvidas para investigar dados, responder perguntas de negócio e analisar indicadores comerciais e operacionais.
 
-## Dashboards Desenvolvidos
+Principais análises:
 
-### 1. Visão Executiva
+- Crescimento mensal das vendas.
+- Análise de devoluções.
+- Desempenho de estoque.
+- Receita por subcategoria.
+- Concentração de receita por cliente.
+- Desempenho por canais de venda.
+- Rentabilidade de produtos e clientes.
+- Ranking de clientes e subcategorias.
+- Participação percentual da receita.
+- Desempenho comercial por categoria.
 
-Análise dos principais indicadores comerciais, incluindo faturamento, lucro, margem de lucro, quantidade vendida, desempenho mensal, canais de venda, categorias e regiões geográficas.
+## Objetivo
 
-![Visão Executiva](imagens/visao-executiva.png)
-
-### 2. Análise de Produtos
-
-Análise de rentabilidade por categoria, subcategoria e produto, permitindo identificar os produtos e categorias com maiores resultados financeiros.
-
-![Análise de Produtos](imagens/analise-produtos.png)
-
-### 3. Análise de Clientes
-
-Avaliação do perfil demográfico e da distribuição dos clientes por faixa de renda, faixa etária, gênero, continente e país.
-
-![Análise de Clientes](imagens/analise-clientes.png)
-
-### 4. Operações e Canais
-
-Análise do desempenho dos canais de venda, faturamento por marca, valores devolvidos, descontos e eficiência comercial por loja.
-
-![Operações e Canais](imagens/operacoes-e-canais.png)
-
-## Principais Indicadores
-
-- Faturamento.
-- Lucro.
-- Margem de lucro.
-- Faturamento em relação ao ano anterior (YoY).
-- Quantidade de vendas.
-- Quantidade vendida.
-- Valor de devoluções.
-- Valor de descontos.
-- Rentabilidade por produto e categoria.
-- Distribuição e perfil demográfico dos clientes.
-- Desempenho por canal de venda.
-- Desempenho comercial por loja.
-
-## Pipeline e Engenharia de Dados
-
-Foi desenvolvido um pipeline em Python integrado ao SQL Server, utilizando SQLAlchemy e PyODBC.
-
-O processamento realiza agregações mensais diretamente no SQL Server, reduzindo o volume de dados transferidos para o Pandas.
-
-O pipeline contempla:
-
-- Conexão com SQL Server.
-- Extração de dados da view de vendas online.
-- Agregação mensal de indicadores.
-- Cálculo de margem, variação mensal (MoM) e variação anual (YoY).
-- Validação de consistência dos resultados.
-- Exportação de dados para CSV.
-- Registro da execução por meio de logs.
-
-## Auditoria de Qualidade dos Dados
-
-Foi desenvolvido um script independente em Python para analisar as 13 views disponíveis no banco de dados.
-
-A auditoria contemplou:
-
-- Contagem de registros.
-- Identificação de valores nulos por coluna.
-- Verificação de duplicidades dentro dos lotes processados.
-- Identificação de valores financeiros negativos nas colunas selecionadas.
-- Processamento em lotes de até 50.000 registros.
-- Exportação dos resultados para CSV.
-
-**Resultados da auditoria:**
-
-- 13 de 13 views encontradas.
-- Mais de 24 milhões de registros nas três principais views de estoque e vendas.
-- Nenhum valor nulo nas colunas auditadas das views de vendas em loja e vendas online.
-- Nenhum valor financeiro negativo identificado nas colunas verificadas dessas duas views.
-- Identificação de campos nulos em determinadas dimensões, incluindo clientes, produtos, lojas e geografia.
-
-**Observação:** a verificação de duplicidades foi realizada dentro de cada lote, não representando uma confirmação de unicidade global entre todos os lotes. Os valores nulos identificados foram mantidos para investigação, sem exclusão automática dos registros.
-
-## Resultados e Aprendizados
-
-O desenvolvimento do projeto proporcionou a aplicação prática de conceitos de análise de dados, engenharia de dados e Business Intelligence.
-
-Entre os principais conhecimentos aplicados estão:
-
-- Manipulação e transformação de dados com Python e Pandas.
-- Consultas, agregações e exploração de dados com SQL Server.
-- Integração entre Python e bancos de dados relacionais.
-- Desenvolvimento de pipelines de dados.
-- Auditoria e validação da qualidade dos dados.
-- Modelagem de dados e relacionamentos.
-- Desenvolvimento de indicadores com DAX.
-- Construção de dashboards e visualizações interativas.
-- Análise de desempenho comercial e apoio à tomada de decisão.
-
-## Conclusão
-
-O **Contoso Retail Intelligence** demonstra a aplicação integrada de ferramentas de análise de dados e Business Intelligence, abrangendo desde a extração e preparação das informações até a construção de dashboards e indicadores estratégicos.
-
-O projeto consolida conhecimentos em Python, SQL Server, Pandas e Power BI, representando uma aplicação prática de competências relevantes para atuação na área de Dados e Business Intelligence.
+Organizar e documentar as consultas SQL utilizadas no projeto, demonstrando a aplicação de SQL Server na estruturação de dados, exploração de informações e desenvolvimento de análises orientadas ao negócio.
